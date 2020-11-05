@@ -3,10 +3,13 @@ the game will be a topdown maze game
 
 
 <!doctype html>
+<head>
+<styles>
+make stuff look nice
+</style>
 <body>
-<canvas width / hught>
+<canvas width / hieght>
 <script>
-var canvas, canvasContext; 
-   window.onload = function() {
-canvas = doc.getelebyid ('gameCanvas');
+canvas setup
+
 
