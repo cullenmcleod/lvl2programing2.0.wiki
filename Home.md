@@ -1,5 +1,5 @@
 Welcome to the lvl2programing2.0 wiki!
-the game will be a topdown maze game
+ the game will be a topdown maze game
 
 
 <!doctype html>
@@ -10,6 +10,6 @@ make stuff look nice
 <body>
 <canvas width / hieght>
 <script>
-canvas setup
+canvas setup* > 
 
 
